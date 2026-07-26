@@ -1,0 +1,8206 @@
+{
+  "categories": [],
+  "questions": [
+    {
+      "id": 1001,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة الأردن؟",
+      "options": [
+        "أبوجا",
+        "طهران",
+        "أنقرة",
+        "عمّان"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1002,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة مصر؟",
+      "options": [
+        "جاكرتا",
+        "الجزائر",
+        "هانيبال",
+        "القاهرة"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1003,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة السعودية؟",
+      "options": [
+        "الرياض",
+        "الإنكا",
+        "أبوظبي",
+        "الدوحة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1004,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة العراق؟",
+      "options": [
+        "مدريد",
+        "بيروت",
+        "باريس",
+        "بغداد"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1005,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة سوريا؟",
+      "options": [
+        "دمشق",
+        "تونس",
+        "ليما",
+        "سيول"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1006,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة لبنان؟",
+      "options": [
+        "الجلد",
+        "بيروت",
+        "برلين",
+        "مدريد"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1007,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة فلسطين؟",
+      "options": [
+        "الفهد",
+        "فيينا",
+        "القلب",
+        "القدس"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1008,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة الإمارات؟",
+      "options": [
+        "أبوظبي",
+        "الرباط",
+        "المريخ",
+        "الرياض"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1009,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة قطر؟",
+      "options": [
+        "الرباط",
+        "300000",
+        "الدوحة",
+        "بانكوك"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1010,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة الكويت؟",
+      "options": [
+        "مدينة الكويت",
+        "درب التبانة",
+        "يوهان غوتنبرغ",
+        "توماس إديسون"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1011,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة عُمان؟",
+      "options": [
+        "تونس",
+        "عمّان",
+        "HTML",
+        "مسقط"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1012,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة البحرين؟",
+      "options": [
+        "الأنباط",
+        "الخرطوم",
+        "الجزائر",
+        "المنامة"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1013,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة المغرب؟",
+      "options": [
+        "طرابلس",
+        "الرباط",
+        "بوغوتا",
+        "الرياض"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1014,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة الجزائر؟",
+      "options": [
+        "الخرطوم",
+        "الجزائر",
+        "المنامة",
+        "هانيبال"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1015,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة تونس؟",
+      "options": [
+        "مسقط",
+        "جوجل",
+        "لندن",
+        "تونس"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1016,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة ليبيا؟",
+      "options": [
+        "بانكوك",
+        "كانبرا",
+        "نيروبي",
+        "طرابلس"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1017,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة السودان؟",
+      "options": [
+        "الخرطوم",
+        "الأنباط",
+        "نواكشوط",
+        "المنامة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1018,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة موريتانيا؟",
+      "options": [
+        "المنامة",
+        "نواكشوط",
+        "الدوحة",
+        "المشتري"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1019,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة تركيا؟",
+      "options": [
+        "أنقرة",
+        "طهران",
+        "بومبي",
+        "بغداد"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1020,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة إيران؟",
+      "options": [
+        "أوسلو",
+        "وارسو",
+        "أنقرة",
+        "طهران"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1021,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة اليابان؟",
+      "options": [
+        "بغداد",
+        "طوكيو",
+        "فيينا",
+        "أنقرة"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1022,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة الصين؟",
+      "options": [
+        "بكين",
+        "مسقط",
+        "HTML",
+        "دمشق"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1023,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة الهند؟",
+      "options": [
+        "إيطاليا",
+        "نيودلهي",
+        "القاهرة",
+        "اليونان"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1024,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة باكستان؟",
+      "options": [
+        "عظمة الركاب",
+        "البرتغالية",
+        "إسلام آباد",
+        "مايكروسوفت"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1025,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة إندونيسيا؟",
+      "options": [
+        "جاكرتا",
+        "المخيخ",
+        "نيروبي",
+        "الرباط"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1026,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة ماليزيا؟",
+      "options": [
+        "ويلينغتون",
+        "البرتغالية",
+        "كوالالمبور",
+        "أحمد شوقي"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1027,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة تايلاند؟",
+      "options": [
+        "بانكوك",
+        "بوغوتا",
+        "نيروبي",
+        "300000"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1028,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة كوريا الجنوبية؟",
+      "options": [
+        "لندن",
+        "هرتز",
+        "الين",
+        "سيول"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1029,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة روسيا؟",
+      "options": [
+        "بغداد",
+        "برلين",
+        "موسكو",
+        "طوكيو"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1030,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة فرنسا؟",
+      "options": [
+        "أمبير",
+        "باريس",
+        "HTTPS",
+        "أوسلو"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1031,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة إيطاليا؟",
+      "options": [
+        "هرتز",
+        "الين",
+        "روما",
+        "ليما"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1032,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة إسبانيا؟",
+      "options": [
+        "أنقرة",
+        "بومبي",
+        "مدريد",
+        "القلب"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1033,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة البرتغال؟",
+      "options": [
+        "كانبرا",
+        "هلسنكي",
+        "جاكرتا",
+        "لشبونة"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1034,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة ألمانيا؟",
+      "options": [
+        "أوسلو",
+        "أثينا",
+        "برلين",
+        "عطارد"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1035,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة اليونان؟",
+      "options": [
+        "أثينا",
+        "الجلد",
+        "مدريد",
+        "أنقرة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1036,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة النمسا؟",
+      "options": [
+        "بيروت",
+        "عمّان",
+        "أوسلو",
+        "فيينا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1037,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة سويسرا؟",
+      "options": [
+        "آبل",
+        "واط",
+        "CSS",
+        "برن"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1038,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة هولندا؟",
+      "options": [
+        "سانتياغو",
+        "أمستردام",
+        "بريتوريا",
+        "السومرية"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1039,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة بلجيكا؟",
+      "options": [
+        "الرياض",
+        "بروكسل",
+        "بانكوك",
+        "نيروبي"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1040,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة السويد؟",
+      "options": [
+        "أمستردام",
+        "ستوكهولم",
+        "سانتياغو",
+        "بريتوريا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1041,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة النرويج؟",
+      "options": [
+        "أوسلو",
+        "الجلد",
+        "أبوجا",
+        "بيروت"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1042,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة الدنمارك؟",
+      "options": [
+        "كوبنهاغن",
+        "البابلية",
+        "الأخطبوط",
+        "تايتانيك"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1043,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة فنلندا؟",
+      "options": [
+        "المريخ",
+        "المخيخ",
+        "نيروبي",
+        "هلسنكي"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1044,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة بولندا؟",
+      "options": [
+        "وارسو",
+        "فيينا",
+        "طوكيو",
+        "عطارد"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1045,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة المملكة المتحدة؟",
+      "options": [
+        "تونس",
+        "مسقط",
+        "لندن",
+        "القلب"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1046,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة الولايات المتحدة؟",
+      "options": [
+        "واشنطن العاصمة",
+        "مكتبة الإسكندرية",
+        "المحيط الهادئ",
+        "ألبرت أينشتاين"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1047,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة كندا؟",
+      "options": [
+        "أوتاوا",
+        "بوغوتا",
+        "جاكرتا",
+        "أبوظبي"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1048,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة المكسيك؟",
+      "options": [
+        "مكسيكو سيتي",
+        "عظمة الفخذ",
+        "فيكتور هوغو",
+        "عظمة الركاب"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1049,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة البرازيل؟",
+      "options": [
+        "ستوكهولم",
+        "الأكسجين",
+        "ابن بطوطة",
+        "برازيليا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1050,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة الأرجنتين؟",
+      "options": [
+        "بوينس آيرس",
+        "إسلام آباد",
+        "كوالالمبور",
+        "الألمانية"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1051,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة تشيلي؟",
+      "options": [
+        "الأكسجين",
+        "السومرية",
+        "سانتياغو",
+        "أمستردام"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1052,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة بيرو؟",
+      "options": [
+        "بكين",
+        "ليما",
+        "HTML",
+        "دمشق"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1053,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة كولومبيا؟",
+      "options": [
+        "أبوظبي",
+        "طرابلس",
+        "بوغوتا",
+        "نيروبي"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1054,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة أستراليا؟",
+      "options": [
+        "بوغوتا",
+        "أبوظبي",
+        "أوتاوا",
+        "كانبرا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1055,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة نيوزيلندا؟",
+      "options": [
+        "ابن الهيثم",
+        "الخوارزمي",
+        "ويلينغتون",
+        "الألمانية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1056,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة كينيا؟",
+      "options": [
+        "الإنكا",
+        "نيروبي",
+        "المخيخ",
+        "بانكوك"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1057,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة إثيوبيا؟",
+      "options": [
+        "بوينس آيرس",
+        "البيزنطية",
+        "أديس أبابا",
+        "سورة البقرة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1058,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة نيجيريا؟",
+      "options": [
+        "أبوجا",
+        "باريس",
+        "أمبير",
+        "عمّان"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1059,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما عاصمة جنوب أفريقيا؟",
+      "options": [
+        "ابن سينا",
+        "السومرية",
+        "برازيليا",
+        "بريتوريا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1060,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أكبر كوكب في المجموعة الشمسية؟",
+      "options": [
+        "المشتري",
+        "نيودلهي",
+        "نواكشوط",
+        "الجزائر"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1061,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أقرب كوكب إلى الشمس؟",
+      "options": [
+        "عطارد",
+        "القمر",
+        "أنقرة",
+        "طوكيو"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1062,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الكوكب المعروف بالكوكب الأحمر؟",
+      "options": [
+        "الرياض",
+        "نيروبي",
+        "المريخ",
+        "طرابلس"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1063,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الكوكب المشهور بحلقاته؟",
+      "options": [
+        "زحل",
+        "Git",
+        "برن",
+        "CSS"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1064,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: القمر الطبيعي للأرض؟",
+      "options": [
+        "القمر",
+        "بيروت",
+        "برلين",
+        "القلب"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1065,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: المجرة التي تقع فيها المجموعة الشمسية؟",
+      "options": [
+        "درب التبانة",
+        "توماس إديسون",
+        "طبقة الأوزون",
+        "إسحاق نيوتن"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1066,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: وحدة قياس القوة؟",
+      "options": [
+        "أوسلو",
+        "عطارد",
+        "نيوتن",
+        "أبوجا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1067,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: وحدة قياس التيار الكهربائي؟",
+      "options": [
+        "فيينا",
+        "أمبير",
+        "أثينا",
+        "عطارد"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1068,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: وحدة قياس القدرة الكهربائية؟",
+      "options": [
+        "مسقط",
+        "صفر",
+        "واط",
+        "100"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1069,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: وحدة قياس التردد؟",
+      "options": [
+        "الين",
+        "لندن",
+        "هرتز",
+        "مسقط"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1070,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الغاز الأكثر وفرة في الغلاف الجوي؟",
+      "options": [
+        "النيتروجين",
+        "أديس أبابا",
+        "البرتغالية",
+        "ابن خلدون"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1071,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الغاز الضروري للتنفس؟",
+      "options": [
+        "بريتوريا",
+        "سانتياغو",
+        "ابن سينا",
+        "الأكسجين"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1072,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: العضو الذي يضخ الدم؟",
+      "options": [
+        "بومبي",
+        "أوسلو",
+        "القلب",
+        "أبوجا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1073,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أكبر عضو في جسم الإنسان؟",
+      "options": [
+        "أمبير",
+        "الجلد",
+        "أثينا",
+        "عمّان"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1074,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أكبر عظمة في جسم الإنسان؟",
+      "options": [
+        "عظمة الفخذ",
+        "كوالالمبور",
+        "بوينس آيرس",
+        "مايكروسوفت"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1075,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أصغر عظمة في جسم الإنسان؟",
+      "options": [
+        "درب التبانة",
+        "عظمة الركاب",
+        "مايكروسوفت",
+        "عظمة الفخذ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1076,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: المادة الوراثية داخل الخلايا؟",
+      "options": [
+        "صفر",
+        "DNA",
+        "زحل",
+        "CSS"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1077,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: العملية التي تصنع بها النباتات غذاءها؟",
+      "options": [
+        "واشنطن العاصمة",
+        "البناء الضوئي",
+        "طبقة الأوزون",
+        "ألبرت أينشتاين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1078,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: درجة تجمد الماء مئويًا؟",
+      "options": [
+        "صفر",
+        "CSS",
+        "آبل",
+        "برن"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1079,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: درجة غليان الماء مئويًا عند الضغط المعتاد؟",
+      "options": [
+        "ليما",
+        "100",
+        "DNA",
+        "صفر"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1080,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: سرعة الضوء تقريبًا بالكيلومتر في الثانية؟",
+      "options": [
+        "300000",
+        "طرابلس",
+        "بوغوتا",
+        "نيروبي"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1081,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: عدد كواكب المجموعة الشمسية؟",
+      "options": [
+        "8",
+        "12",
+        "100",
+        "7"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1082,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: عدد أزواج الكروموسومات لدى الإنسان؟",
+      "options": [
+        "23",
+        "7",
+        "Git",
+        "GPU"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1083,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الجزء المسؤول عن التوازن في الدماغ؟",
+      "options": [
+        "المخيخ",
+        "الرباط",
+        "بروكسل",
+        "300000"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1084,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الجزء النباتي الذي يمتص الماء من التربة؟",
+      "options": [
+        "نيوتن",
+        "أثينا",
+        "أوسلو",
+        "الجذر"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1085,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الطبقة التي تحمي الأرض من الأشعة فوق البنفسجية؟",
+      "options": [
+        "ويليام شكسبير",
+        "مدينة الكويت",
+        "يوهان غوتنبرغ",
+        "طبقة الأوزون"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1086,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أعمق محيطات الأرض؟",
+      "options": [
+        "المحيط الهادئ",
+        "مدينة الكويت",
+        "طبقة الأوزون",
+        "الريشة الطائرة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1087,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أكبر حيوان معروف؟",
+      "options": [
+        "سورة الكوثر",
+        "الحوت الأزرق",
+        "المحيط الهادئ",
+        "يوهان غوتنبرغ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1088,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أسرع حيوان بري؟",
+      "options": [
+        "موسكو",
+        "عطارد",
+        "بيروت",
+        "الفهد"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1089,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الحيوان الذي يملك ثلاثة قلوب؟",
+      "options": [
+        "بريتوريا",
+        "ويلينغتون",
+        "الأخطبوط",
+        "كوبنهاغن"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1090,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الحضارة التي بنت البتراء؟",
+      "options": [
+        "إيطاليا",
+        "نيودلهي",
+        "الأنباط",
+        "القاهرة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1091,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الحضارة التي بنت أهرامات الجيزة؟",
+      "options": [
+        "المصريون القدماء",
+        "ألبرت أينشتاين",
+        "مكتبة الإسكندرية",
+        "الفرنك السويسري"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1092,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: مخترع الطباعة بالحروف المتحركة في أوروبا؟",
+      "options": [
+        "نيل أرمسترونغ",
+        "واشنطن العاصمة",
+        "يوهان غوتنبرغ",
+        "الحوت الأزرق"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1093,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: مخترع المصباح الكهربائي العملي الشهير؟",
+      "options": [
+        "درب التبانة",
+        "ويليام شكسبير",
+        "سورة البقرة",
+        "توماس إديسون"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1094,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: العالم الذي صاغ قوانين الحركة؟",
+      "options": [
+        "إسحاق نيوتن",
+        "عظمة الركاب",
+        "بوينس آيرس",
+        "ليو تولستوي"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1095,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: العالم المرتبط بنظرية النسبية؟",
+      "options": [
+        "ألبرت أينشتاين",
+        "نيل أرمسترونغ",
+        "مدينة الكويت",
+        "واشنطن العاصمة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1096,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الرحالة المغربي صاحب كتاب تحفة النظار؟",
+      "options": [
+        "تايتانيك",
+        "برازيليا",
+        "البابلية",
+        "ابن بطوطة"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1097,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: مؤسس علم الجبر؟",
+      "options": [
+        "الخوارزمي",
+        "البيزنطية",
+        "ابن بطوطة",
+        "كوالالمبور"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1098,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الطبيب المسلم صاحب كتاب القانون في الطب؟",
+      "options": [
+        "البابلية",
+        "برازيليا",
+        "ابن سينا",
+        "بريتوريا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1099,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: العالم الذي اشتهر بدراسة البصريات؟",
+      "options": [
+        "بوينس آيرس",
+        "ابن الهيثم",
+        "مايكروسوفت",
+        "عظمة الفخذ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1100,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: المدينة الرومانية التي دفنها بركان فيزوف؟",
+      "options": [
+        "الجلد",
+        "بومبي",
+        "عمّان",
+        "بيروت"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1101,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: المدينة التي كانت عاصمة الدولة العباسية؟",
+      "options": [
+        "أبوجا",
+        "باريس",
+        "بغداد",
+        "HTTPS"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1102,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: القائد المسلم في معركة حطين؟",
+      "options": [
+        "المصريون القدماء",
+        "الحرب العالمية الأولى",
+        "ميغيل دي ثيربانتس",
+        "صلاح الدين الأيوبي"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1103,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: القائد القرطاجي الذي عبر جبال الألب؟",
+      "options": [
+        "هانيبال",
+        "الخرطوم",
+        "نيودلهي",
+        "الجزائر"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1104,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الإمبراطورية التي اتخذت القسطنطينية عاصمة؟",
+      "options": [
+        "سانتياغو",
+        "البيزنطية",
+        "الأخطبوط",
+        "ويلينغتون"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1105,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الحضارة التي استخدمت الكتابة المسمارية؟",
+      "options": [
+        "السومرية",
+        "سانتياغو",
+        "البابلية",
+        "تايتانيك"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1106,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الحضارة التي اشتهرت بحدائق بابل؟",
+      "options": [
+        "البابلية",
+        "الأخطبوط",
+        "ستوكهولم",
+        "السومرية"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1107,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: المكتبة القديمة الشهيرة في مصر؟",
+      "options": [
+        "مكتبة الإسكندرية",
+        "المصريون القدماء",
+        "لودفيغ فان بيتهوفن",
+        "المحيط الهادئ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1108,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أول إنسان مشى على سطح القمر؟",
+      "options": [
+        "مدينة الكويت",
+        "نيل أرمسترونغ",
+        "فنسنت فان غوخ",
+        "واشنطن العاصمة"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1109,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: السفينة الشهيرة التي غرقت عام 1912؟",
+      "options": [
+        "ابن سينا",
+        "سانتياغو",
+        "السومرية",
+        "تايتانيك"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1110,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الدولة التي انطلقت منها النهضة الأوروبية؟",
+      "options": [
+        "المنامة",
+        "نيودلهي",
+        "إيطاليا",
+        "300000"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1111,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الحرب التي استمرت من 1914 إلى 1918؟",
+      "options": [
+        "لودفيغ فان بيتهوفن",
+        "الريشة الطائرة",
+        "الحرب العالمية الأولى",
+        "الحرب العالمية الثانية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1112,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الحرب التي انتهت عام 1945؟",
+      "options": [
+        "الحرب العالمية الأولى",
+        "الحرب العالمية الثانية",
+        "الجنيه الإسترليني",
+        "غابرييل غارسيا ماركيز"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1113,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: المدينة التي تضم الكولوسيوم؟",
+      "options": [
+        "مسقط",
+        "جوجل",
+        "روما",
+        "تونس"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1114,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الموقع الأثري الشهير ماتشو بيتشو بناه شعب؟",
+      "options": [
+        "المريخ",
+        "بوغوتا",
+        "نيروبي",
+        "الإنكا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1115,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: مؤلف رواية البؤساء؟",
+      "options": [
+        "سورة البقرة",
+        "ليو تولستوي",
+        "فيكتور هوغو",
+        "مكسيكو سيتي"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1116,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: مؤلف مسرحية هاملت؟",
+      "options": [
+        "مدينة الكويت",
+        "البناء الضوئي",
+        "ويليام شكسبير",
+        "فنسنت فان غوخ"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1117,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: مؤلف رواية دون كيشوت؟",
+      "options": [
+        "ميغيل دي ثيربانتس",
+        "المحيط الهادئ",
+        "واشنطن العاصمة",
+        "مكتبة الإسكندرية"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1118,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: مؤلف رواية الحرب والسلام؟",
+      "options": [
+        "إسحاق نيوتن",
+        "بوينس آيرس",
+        "عظمة الفخذ",
+        "ليو تولستوي"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1119,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: مؤلف رواية مئة عام من العزلة؟",
+      "options": [
+        "لودفيغ فان بيتهوفن",
+        "الحرب العالمية الأولى",
+        "غابرييل غارسيا ماركيز",
+        "الريشة الطائرة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1120,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الشاعر الملقب بأمير الشعراء؟",
+      "options": [
+        "برازيليا",
+        "ويلينغتون",
+        "أحمد شوقي",
+        "السومرية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1121,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: مؤلف مقدمة ابن خلدون؟",
+      "options": [
+        "ابن خلدون",
+        "ابن الهيثم",
+        "الأكسجين",
+        "عظمة الفخذ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1122,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الرسام الذي رسم الموناليزا؟",
+      "options": [
+        "ليوناردو دا فينشي",
+        "واشنطن العاصمة",
+        "المصريون القدماء",
+        "الجنيه الإسترليني"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1123,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الرسام الهولندي صاحب لوحة ليلة النجوم؟",
+      "options": [
+        "البناء الضوئي",
+        "ألبرت أينشتاين",
+        "فنسنت فان غوخ",
+        "توماس إديسون"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1124,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الموسيقي الذي ألّف السيمفونية التاسعة الشهيرة؟",
+      "options": [
+        "لودفيغ فان بيتهوفن",
+        "غابرييل غارسيا ماركيز",
+        "ميغيل دي ثيربانتس",
+        "صلاح الدين الأيوبي"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1125,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: اللغة الرسمية في البرازيل؟",
+      "options": [
+        "ليو تولستوي",
+        "البرتغالية",
+        "ابن الهيثم",
+        "إسلام آباد"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1126,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: اللغة الرسمية في النمسا؟",
+      "options": [
+        "الألمانية",
+        "البيزنطية",
+        "تايتانيك",
+        "أمستردام"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1127,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: العملة الرسمية في اليابان؟",
+      "options": [
+        "الين",
+        "سيول",
+        "تونس",
+        "جوجل"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1128,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: العملة الرسمية في المملكة المتحدة؟",
+      "options": [
+        "الجنيه الإسترليني",
+        "مكتبة الإسكندرية",
+        "ليوناردو دا فينشي",
+        "واشنطن العاصمة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1129,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: العملة الرسمية في سويسرا؟",
+      "options": [
+        "واشنطن العاصمة",
+        "مكتبة الإسكندرية",
+        "الفرنك السويسري",
+        "ألبرت أينشتاين"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1130,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أطول سورة في القرآن الكريم؟",
+      "options": [
+        "إسحاق نيوتن",
+        "سورة البقرة",
+        "عظمة الركاب",
+        "النيتروجين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1131,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أقصر سورة في القرآن الكريم؟",
+      "options": [
+        "سورة الكوثر",
+        "طبقة الأوزون",
+        "ابن الهيثم",
+        "كوالالمبور"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1132,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: عدد أيام الأسبوع؟",
+      "options": [
+        "7",
+        "12",
+        "GPU",
+        "100"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1133,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: عدد أشهر السنة الميلادية؟",
+      "options": [
+        "12",
+        "GPU",
+        "CPU",
+        "زحل"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1134,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: عدد ألوان قوس قزح الشائعة؟",
+      "options": [
+        "واط",
+        "11",
+        "8",
+        "7"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1135,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الرياضة التي تستخدم مضربًا وريشة؟",
+      "options": [
+        "ألبرت أينشتاين",
+        "الريشة الطائرة",
+        "المحيط الهادئ",
+        "يوهان غوتنبرغ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1136,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: عدد اللاعبين الأساسيين في فريق كرة السلة؟",
+      "options": [
+        "5",
+        "23",
+        "7",
+        "12"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1137,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: عدد اللاعبين الأساسيين في فريق كرة القدم؟",
+      "options": [
+        "11",
+        "Git",
+        "8",
+        "CPU"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1138,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: عدد الحلقات في شعار الألعاب الأولمبية؟",
+      "options": [
+        "12",
+        "23",
+        "100",
+        "5"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1139,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الدولة التي نشأت فيها الألعاب الأولمبية القديمة؟",
+      "options": [
+        "المشتري",
+        "القاهرة",
+        "اليونان",
+        "بريتوريا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1140,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الشركة المطورة لنظام أندرويد؟",
+      "options": [
+        "روما",
+        "جوجل",
+        "دمشق",
+        "الين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1141,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الشركة المطورة لنظام ويندوز؟",
+      "options": [
+        "أديس أبابا",
+        "مايكروسوفت",
+        "النيتروجين",
+        "كوالالمبور"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1142,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: الشركة المنتجة لهواتف آيفون؟",
+      "options": [
+        "واط",
+        "100",
+        "صفر",
+        "آبل"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1143,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: لغة ترميز صفحات الويب؟",
+      "options": [
+        "روما",
+        "لندن",
+        "HTML",
+        "الين"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1144,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: اللغة المستخدمة لتنسيق صفحات الويب؟",
+      "options": [
+        "CPU",
+        "100",
+        "برن",
+        "CSS"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1145,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: أداة تتبع إصدارات الكود؟",
+      "options": [
+        "RAM",
+        "زحل",
+        "Git",
+        "لندن"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1146,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: وحدة المعالجة المركزية؟",
+      "options": [
+        "زحل",
+        "Git",
+        "CPU",
+        "CSS"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1147,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: ذاكرة الوصول العشوائي؟",
+      "options": [
+        "RAM",
+        "جوجل",
+        "GPU",
+        "واط"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1148,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: معالج الرسوميات؟",
+      "options": [
+        "هرتز",
+        "100",
+        "RAM",
+        "GPU"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1149,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "ما الإجابة الصحيحة: البروتوكول الشائع لتصفح الويب الآمن؟",
+      "options": [
+        "HTTPS",
+        "مدريد",
+        "عطارد",
+        "عمّان"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1150,
+      "category": "general",
+      "difficulty": "easy",
+      "kind": "normal",
+      "text": "اختر المصطلح الصحيح الذي يعبّر عن: السفينة الشهيرة التي غرقت عام 1912.",
+      "options": [
+        "أمستردام",
+        "برازيليا",
+        "تايتانيك",
+        "ستوكهولم"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1151,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "عمّان عاصمة أي دولة؟",
+      "options": [
+        "هولندا",
+        "فلسطين",
+        "النمسا",
+        "الأردن"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1152,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "القاهرة عاصمة أي دولة؟",
+      "options": [
+        "مصر",
+        "سيول",
+        "Au",
+        "كندا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1153,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "الرياض عاصمة أي دولة؟",
+      "options": [
+        "النرويج",
+        "البرازيل",
+        "السعودية",
+        "أستراليا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1154,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "بغداد عاصمة أي دولة؟",
+      "options": [
+        "العراق",
+        "السويد",
+        "بولندا",
+        "أوروبا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1155,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "دمشق عاصمة أي دولة؟",
+      "options": [
+        "ليبيا",
+        "سوريا",
+        "موسكو",
+        "الصين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1156,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "بيروت عاصمة أي دولة؟",
+      "options": [
+        "باريس",
+        "تشيلي",
+        "لبنان",
+        "روسيا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1157,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "القدس عاصمة أي دولة؟",
+      "options": [
+        "فلسطين",
+        "الكويت",
+        "السويد",
+        "العراق"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1158,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "أبوظبي عاصمة أي دولة؟",
+      "options": [
+        "البرازيل",
+        "أستراليا",
+        "الإمارات",
+        "الجزائر"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1159,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "الدوحة عاصمة أي دولة؟",
+      "options": [
+        "مصر",
+        "Hg",
+        "قطر",
+        "Au"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1160,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "مدينة الكويت عاصمة أي دولة؟",
+      "options": [
+        "بانكوك",
+        "الكويت",
+        "هولندا",
+        "فنلندا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1161,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "مسقط عاصمة أي دولة؟",
+      "options": [
+        "كينيا",
+        "عُمان",
+        "تشيلي",
+        "فرنسا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1162,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "المنامة عاصمة أي دولة؟",
+      "options": [
+        "النرويج",
+        "تايلاند",
+        "إسبانيا",
+        "البحرين"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1163,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "الرباط عاصمة أي دولة؟",
+      "options": [
+        "الكويت",
+        "جاكرتا",
+        "المغرب",
+        "بولندا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1164,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "الجزائر عاصمة أي دولة؟",
+      "options": [
+        "نيودلهي",
+        "ألمانيا",
+        "إسبانيا",
+        "الجزائر"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1165,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "تونس عاصمة أي دولة؟",
+      "options": [
+        "إيران",
+        "سيول",
+        "كندا",
+        "تونس"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1166,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "طرابلس عاصمة أي دولة؟",
+      "options": [
+        "الهند",
+        "روسيا",
+        "تركيا",
+        "ليبيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1167,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "الخرطوم عاصمة أي دولة؟",
+      "options": [
+        "السودان",
+        "باكستان",
+        "نيجيريا",
+        "البحرين"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1168,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "نواكشوط عاصمة أي دولة؟",
+      "options": [
+        "الأرجنتين",
+        "إندونيسيا",
+        "إسلام آباد",
+        "موريتانيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1169,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "أنقرة عاصمة أي دولة؟",
+      "options": [
+        "سوريا",
+        "تركيا",
+        "عُمان",
+        "باريس"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1170,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "طهران عاصمة أي دولة؟",
+      "options": [
+        "سوريا",
+        "الصين",
+        "فرنسا",
+        "إيران"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1171,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "طوكيو عاصمة أي دولة؟",
+      "options": [
+        "اليابان",
+        "البحرين",
+        "اليونان",
+        "النرويج"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1172,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "بكين عاصمة أي دولة؟",
+      "options": [
+        "الصين",
+        "كينيا",
+        "باريس",
+        "إيران"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1173,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "نيودلهي عاصمة أي دولة؟",
+      "options": [
+        "الهند",
+        "إيران",
+        "عُمان",
+        "باريس"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1174,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "إسلام آباد عاصمة أي دولة؟",
+      "options": [
+        "إيطاليا",
+        "باكستان",
+        "ماليزيا",
+        "أفريقيا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1175,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "جاكرتا عاصمة أي دولة؟",
+      "options": [
+        "أوقيانوسيا",
+        "إندونيسيا",
+        "السعودية",
+        "نيوزيلندا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1176,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "كوالالمبور عاصمة أي دولة؟",
+      "options": [
+        "إيطاليا",
+        "نيجيريا",
+        "ماليزيا",
+        "السودان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1177,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "بانكوك عاصمة أي دولة؟",
+      "options": [
+        "ماليزيا",
+        "تايلاند",
+        "الجزائر",
+        "النرويج"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1178,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "سيول عاصمة أي دولة؟",
+      "options": [
+        "كوريا الجنوبية",
+        "موريتانيا",
+        "الولايات المتحدة",
+        "أوقيانوسيا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1179,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "موسكو عاصمة أي دولة؟",
+      "options": [
+        "الصين",
+        "كينيا",
+        "الهند",
+        "روسيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1180,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "باريس عاصمة أي دولة؟",
+      "options": [
+        "روسيا",
+        "فرنسا",
+        "تشيلي",
+        "تركيا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1181,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "روما عاصمة أي دولة؟",
+      "options": [
+        "إيطاليا",
+        "البحرين",
+        "اليابان",
+        "المكسيك"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1182,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "مدريد عاصمة أي دولة؟",
+      "options": [
+        "أفريقيا",
+        "البحرين",
+        "ألمانيا",
+        "إسبانيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1183,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "لشبونة عاصمة أي دولة؟",
+      "options": [
+        "البرتغال",
+        "البرازيل",
+        "إسبانيا",
+        "الإمارات"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1184,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "برلين عاصمة أي دولة؟",
+      "options": [
+        "باكستان",
+        "ألمانيا",
+        "البحرين",
+        "السودان"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1185,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "أثينا عاصمة أي دولة؟",
+      "options": [
+        "باكستان",
+        "تايلاند",
+        "اليونان",
+        "نيودلهي"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1186,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "فيينا عاصمة أي دولة؟",
+      "options": [
+        "السويد",
+        "هولندا",
+        "بانكوك",
+        "النمسا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1187,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "برن عاصمة أي دولة؟",
+      "options": [
+        "هولندا",
+        "الأردن",
+        "العراق",
+        "سويسرا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1188,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "أمستردام عاصمة أي دولة؟",
+      "options": [
+        "هولندا",
+        "الأردن",
+        "المغرب",
+        "الكويت"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1189,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "بروكسل عاصمة أي دولة؟",
+      "options": [
+        "سويسرا",
+        "بلجيكا",
+        "الأردن",
+        "بولندا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1190,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ستوكهولم عاصمة أي دولة؟",
+      "options": [
+        "السويد",
+        "هولندا",
+        "جاكرتا",
+        "فنلندا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1191,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "أوسلو عاصمة أي دولة؟",
+      "options": [
+        "أفريقيا",
+        "نيودلهي",
+        "ماليزيا",
+        "النرويج"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1192,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "كوبنهاغن عاصمة أي دولة؟",
+      "options": [
+        "تايلاند",
+        "الجزائر",
+        "البرتغال",
+        "الدنمارك"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1193,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "هلسنكي عاصمة أي دولة؟",
+      "options": [
+        "هولندا",
+        "فنلندا",
+        "جاكرتا",
+        "السويد"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1194,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "وارسو عاصمة أي دولة؟",
+      "options": [
+        "النمسا",
+        "بولندا",
+        "بلجيكا",
+        "أوروبا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1195,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "لندن عاصمة أي دولة؟",
+      "options": [
+        "أوقيانوسيا",
+        "أمريكا الشمالية",
+        "كوريا الجنوبية",
+        "المملكة المتحدة"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1196,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "واشنطن العاصمة عاصمة أي دولة؟",
+      "options": [
+        "إندونيسيا",
+        "أوقيانوسيا",
+        "أمريكا الجنوبية",
+        "الولايات المتحدة"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1197,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "أوتاوا عاصمة أي دولة؟",
+      "options": [
+        "كندا",
+        "تونس",
+        "عُمان",
+        "فرنسا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1198,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "مكسيكو سيتي عاصمة أي دولة؟",
+      "options": [
+        "إسبانيا",
+        "أفريقيا",
+        "المكسيك",
+        "اليابان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1199,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "برازيليا عاصمة أي دولة؟",
+      "options": [
+        "البرازيل",
+        "اليابان",
+        "البحرين",
+        "السعودية"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1200,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "بوينس آيرس عاصمة أي دولة؟",
+      "options": [
+        "كولومبيا",
+        "أستراليا",
+        "الأرجنتين",
+        "الإمارات"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1201,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "سانتياغو عاصمة أي دولة؟",
+      "options": [
+        "تشيلي",
+        "فرنسا",
+        "الهند",
+        "موسكو"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1202,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ليما عاصمة أي دولة؟",
+      "options": [
+        "الهند",
+        "بيرو",
+        "سوريا",
+        "سيول"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1203,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "بوغوتا عاصمة أي دولة؟",
+      "options": [
+        "كولومبيا",
+        "البرازيل",
+        "الدنمارك",
+        "السعودية"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1204,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "كانبرا عاصمة أي دولة؟",
+      "options": [
+        "إندونيسيا",
+        "اليونان",
+        "أستراليا",
+        "تايلاند"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1205,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ويلينغتون عاصمة أي دولة؟",
+      "options": [
+        "نيوزيلندا",
+        "الدنمارك",
+        "أوقيانوسيا",
+        "الإمارات"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1206,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "نيروبي عاصمة أي دولة؟",
+      "options": [
+        "تركيا",
+        "ليبيا",
+        "كينيا",
+        "تشيلي"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1207,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "أديس أبابا عاصمة أي دولة؟",
+      "options": [
+        "الجزائر",
+        "إيطاليا",
+        "إسبانيا",
+        "إثيوبيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1208,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "أبوجا عاصمة أي دولة؟",
+      "options": [
+        "نيجيريا",
+        "ألمانيا",
+        "ماليزيا",
+        "المكسيك"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1209,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "بريتوريا عاصمة أي دولة؟",
+      "options": [
+        "أمريكا الجنوبية",
+        "أمريكا الشمالية",
+        "جنوب أفريقيا",
+        "الولايات المتحدة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1210,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع الأردن؟",
+      "options": [
+        "الهند",
+        "مصر",
+        "سيول",
+        "آسيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1211,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع مصر؟",
+      "options": [
+        "باكستان",
+        "أفريقيا",
+        "البحرين",
+        "الجزائر"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1212,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع السعودية؟",
+      "options": [
+        "إيران",
+        "آسيا",
+        "باريس",
+        "سيول"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1213,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع العراق؟",
+      "options": [
+        "الصين",
+        "روما",
+        "باريس",
+        "آسيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1214,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع سوريا؟",
+      "options": [
+        "موسكو",
+        "تشيلي",
+        "عُمان",
+        "آسيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1215,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع لبنان؟",
+      "options": [
+        "موسكو",
+        "تركيا",
+        "الصين",
+        "آسيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1216,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع فلسطين؟",
+      "options": [
+        "آسيا",
+        "قطر",
+        "تونس",
+        "كندا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1217,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع الإمارات؟",
+      "options": [
+        "تركيا",
+        "آسيا",
+        "بيرو",
+        "سوريا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1218,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع قطر؟",
+      "options": [
+        "كندا",
+        "مصر",
+        "باريس",
+        "آسيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1219,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع الكويت؟",
+      "options": [
+        "روما",
+        "كندا",
+        "تركيا",
+        "آسيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1220,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع عُمان؟",
+      "options": [
+        "الهند",
+        "كينيا",
+        "آسيا",
+        "لبنان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1221,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع البحرين؟",
+      "options": [
+        "فرنسا",
+        "موسكو",
+        "آسيا",
+        "لبنان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1222,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع المغرب؟",
+      "options": [
+        "إثيوبيا",
+        "نيودلهي",
+        "أفريقيا",
+        "اليونان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1223,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع الجزائر؟",
+      "options": [
+        "إثيوبيا",
+        "اليونان",
+        "أفريقيا",
+        "الجزائر"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1224,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع تونس؟",
+      "options": [
+        "أفريقيا",
+        "إسبانيا",
+        "ماليزيا",
+        "اليابان"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1225,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع ليبيا؟",
+      "options": [
+        "تايلاند",
+        "باكستان",
+        "إثيوبيا",
+        "أفريقيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1226,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع السودان؟",
+      "options": [
+        "أفريقيا",
+        "إيطاليا",
+        "ألمانيا",
+        "السودان"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1227,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع موريتانيا؟",
+      "options": [
+        "أفريقيا",
+        "إسبانيا",
+        "النرويج",
+        "إثيوبيا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1228,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع تركيا؟",
+      "options": [
+        "كندا",
+        "آسيا",
+        "الصين",
+        "تركيا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1229,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع إيران؟",
+      "options": [
+        "كندا",
+        "الصين",
+        "آسيا",
+        "فرنسا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1230,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع اليابان؟",
+      "options": [
+        "كينيا",
+        "روسيا",
+        "آسيا",
+        "تركيا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1231,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع الصين؟",
+      "options": [
+        "عُمان",
+        "آسيا",
+        "روما",
+        "فرنسا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1232,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع الهند؟",
+      "options": [
+        "روسيا",
+        "كندا",
+        "كينيا",
+        "آسيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1233,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع باكستان؟",
+      "options": [
+        "الصين",
+        "باريس",
+        "آسيا",
+        "فرنسا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1234,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع إندونيسيا؟",
+      "options": [
+        "روما",
+        "كينيا",
+        "آسيا",
+        "سيول"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1235,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع ماليزيا؟",
+      "options": [
+        "الصين",
+        "آسيا",
+        "بيرو",
+        "قطر"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1236,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع تايلاند؟",
+      "options": [
+        "تونس",
+        "آسيا",
+        "تركيا",
+        "مدريد"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1237,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع كوريا الجنوبية؟",
+      "options": [
+        "موسكو",
+        "كندا",
+        "آسيا",
+        "سيول"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1238,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع روسيا؟",
+      "options": [
+        "أوروبا",
+        "بولندا",
+        "المغرب",
+        "العراق"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1239,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع فرنسا؟",
+      "options": [
+        "أوروبا",
+        "النمسا",
+        "سويسرا",
+        "المغرب"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1240,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع إيطاليا؟",
+      "options": [
+        "فلسطين",
+        "أوروبا",
+        "الكويت",
+        "سويسرا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1241,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع إسبانيا؟",
+      "options": [
+        "هولندا",
+        "العراق",
+        "بولندا",
+        "أوروبا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1242,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع البرتغال؟",
+      "options": [
+        "أوروبا",
+        "بانكوك",
+        "الأردن",
+        "الكويت"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1243,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع ألمانيا؟",
+      "options": [
+        "الأردن",
+        "المغرب",
+        "أوروبا",
+        "العراق"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1244,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع اليونان؟",
+      "options": [
+        "هولندا",
+        "فنلندا",
+        "بلجيكا",
+        "أوروبا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1245,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع النمسا؟",
+      "options": [
+        "بلجيكا",
+        "أوروبا",
+        "المغرب",
+        "بانكوك"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1246,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع سويسرا؟",
+      "options": [
+        "الكويت",
+        "بلجيكا",
+        "النمسا",
+        "أوروبا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1247,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع هولندا؟",
+      "options": [
+        "بولندا",
+        "أوروبا",
+        "بلجيكا",
+        "الكويت"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1248,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع بلجيكا؟",
+      "options": [
+        "الكويت",
+        "هولندا",
+        "جاكرتا",
+        "أوروبا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1249,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع السويد؟",
+      "options": [
+        "العراق",
+        "بلجيكا",
+        "أوروبا",
+        "هولندا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1250,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع النرويج؟",
+      "options": [
+        "أوروبا",
+        "بولندا",
+        "المغرب",
+        "فنلندا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1251,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع الدنمارك؟",
+      "options": [
+        "فنلندا",
+        "فلسطين",
+        "أوروبا",
+        "جاكرتا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1252,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع فنلندا؟",
+      "options": [
+        "هولندا",
+        "بولندا",
+        "أوروبا",
+        "بلجيكا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1253,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع بولندا؟",
+      "options": [
+        "النمسا",
+        "أوروبا",
+        "بانكوك",
+        "فنلندا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1254,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع المملكة المتحدة؟",
+      "options": [
+        "أوروبا",
+        "النمسا",
+        "هولندا",
+        "السويد"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1255,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع الولايات المتحدة؟",
+      "options": [
+        "أمريكا الشمالية",
+        "جنوب أفريقيا",
+        "كوريا الجنوبية",
+        "المملكة المتحدة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1256,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع كندا؟",
+      "options": [
+        "كوالالمبور",
+        "أوقيانوسيا",
+        "أمريكا الشمالية",
+        "المملكة المتحدة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1257,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع المكسيك؟",
+      "options": [
+        "كوالالمبور",
+        "أمريكا الشمالية",
+        "إسلام آباد",
+        "المملكة المتحدة"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1258,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع البرازيل؟",
+      "options": [
+        "الأرجنتين",
+        "أمريكا الجنوبية",
+        "كوالالمبور",
+        "إندونيسيا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1259,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع الأرجنتين؟",
+      "options": [
+        "أمريكا الجنوبية",
+        "كوريا الجنوبية",
+        "موريتانيا",
+        "كوالالمبور"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1260,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع تشيلي؟",
+      "options": [
+        "أمريكا الجنوبية",
+        "الولايات المتحدة",
+        "أمريكا الشمالية",
+        "إندونيسيا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1261,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع بيرو؟",
+      "options": [
+        "أمريكا الشمالية",
+        "أمريكا الجنوبية",
+        "جنوب أفريقيا",
+        "الأرجنتين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1262,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع كولومبيا؟",
+      "options": [
+        "أوقيانوسيا",
+        "أمريكا الجنوبية",
+        "موريتانيا",
+        "كوالالمبور"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1263,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع أستراليا؟",
+      "options": [
+        "كوالالمبور",
+        "موريتانيا",
+        "أوقيانوسيا",
+        "أستراليا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1264,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع نيوزيلندا؟",
+      "options": [
+        "أوقيانوسيا",
+        "البرتغال",
+        "موريتانيا",
+        "السعودية"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1265,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع كينيا؟",
+      "options": [
+        "السودان",
+        "تايلاند",
+        "أفريقيا",
+        "البحرين"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1266,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع إثيوبيا؟",
+      "options": [
+        "المكسيك",
+        "نيودلهي",
+        "أفريقيا",
+        "إسبانيا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1267,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع نيجيريا؟",
+      "options": [
+        "نيودلهي",
+        "أفريقيا",
+        "ألمانيا",
+        "البحرين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1268,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "في أي قارة تقع جنوب أفريقيا؟",
+      "options": [
+        "ألمانيا",
+        "النرويج",
+        "المكسيك",
+        "أفريقيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1269,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الهيدروجين؟",
+      "options": [
+        "O",
+        "He",
+        "H",
+        "Fe"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1270,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الهيليوم؟",
+      "options": [
+        "Na",
+        "Au",
+        "Hg",
+        "He"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1271,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الكربون؟",
+      "options": [
+        "C",
+        "Ag",
+        "He",
+        "O"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1272,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر النيتروجين؟",
+      "options": [
+        "O",
+        "I",
+        "Cu",
+        "N"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1273,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الأكسجين؟",
+      "options": [
+        "U",
+        "O",
+        "Al",
+        "N"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1274,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الصوديوم؟",
+      "options": [
+        "He",
+        "Na",
+        "Zn",
+        "Ag"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1275,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر المغنيسيوم؟",
+      "options": [
+        "Si",
+        "Mg",
+        "Au",
+        "Pb"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1276,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الألومنيوم؟",
+      "options": [
+        "Zn",
+        "Au",
+        "Al",
+        "Ca"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1277,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر السيليكون؟",
+      "options": [
+        "Mg",
+        "Ag",
+        "Fe",
+        "Si"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1278,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الكلور؟",
+      "options": [
+        "Mg",
+        "Cl",
+        "Sn",
+        "He"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1279,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر البوتاسيوم؟",
+      "options": [
+        "O",
+        "Sn",
+        "Ca",
+        "K"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1280,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الكالسيوم؟",
+      "options": [
+        "Ag",
+        "He",
+        "Pb",
+        "Ca"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1281,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الحديد؟",
+      "options": [
+        "Hg",
+        "Fe",
+        "Al",
+        "Au"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1282,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر النحاس؟",
+      "options": [
+        "Zn",
+        "Cl",
+        "Al",
+        "Cu"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1283,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الزنك؟",
+      "options": [
+        "Zn",
+        "Na",
+        "Sn",
+        "Al"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1284,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الفضة؟",
+      "options": [
+        "Ag",
+        "Zn",
+        "Fe",
+        "He"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1285,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر القصدير؟",
+      "options": [
+        "Na",
+        "Cl",
+        "Cu",
+        "Sn"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1286,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر اليود؟",
+      "options": [
+        "I",
+        "K",
+        "H",
+        "Si"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1287,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الذهب؟",
+      "options": [
+        "Ag",
+        "Au",
+        "Mg",
+        "He"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1288,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الزئبق؟",
+      "options": [
+        "Pb",
+        "Na",
+        "Si",
+        "Hg"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1289,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر الرصاص؟",
+      "options": [
+        "Hg",
+        "Na",
+        "Ca",
+        "Pb"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1290,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "ما الرمز الكيميائي لعنصر اليورانيوم؟",
+      "options": [
+        "Al",
+        "K",
+        "Si",
+        "U"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1291,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة الهند.",
+      "options": [
+        "اليابان",
+        "نيودلهي",
+        "اليونان",
+        "النرويج"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1292,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة باكستان.",
+      "options": [
+        "كولومبيا",
+        "إسلام آباد",
+        "نيوزيلندا",
+        "أستراليا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1293,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة إندونيسيا.",
+      "options": [
+        "الأردن",
+        "السويد",
+        "بولندا",
+        "جاكرتا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1294,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة ماليزيا.",
+      "options": [
+        "إندونيسيا",
+        "كوالالمبور",
+        "الدنمارك",
+        "نيوزيلندا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1295,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة تايلاند.",
+      "options": [
+        "بانكوك",
+        "العراق",
+        "الكويت",
+        "فلسطين"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1296,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة كوريا الجنوبية.",
+      "options": [
+        "روما",
+        "عُمان",
+        "سيول",
+        "كندا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1297,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة روسيا.",
+      "options": [
+        "تركيا",
+        "موسكو",
+        "ليبيا",
+        "تشيلي"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1298,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة فرنسا.",
+      "options": [
+        "باريس",
+        "إيران",
+        "عُمان",
+        "مدريد"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1299,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة إيطاليا.",
+      "options": [
+        "كندا",
+        "سيول",
+        "تونس",
+        "روما"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1300,
+      "category": "general",
+      "difficulty": "medium",
+      "kind": "normal",
+      "text": "اختر العاصمة الصحيحة لدولة إسبانيا.",
+      "options": [
+        "روسيا",
+        "كينيا",
+        "مدريد",
+        "موسكو"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1301,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز H؟",
+      "options": [
+        "الهيدروجين",
+        "المغنيسيوم",
+        "إندونيسيا",
+        "سوريا — دمشق"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1302,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز He؟",
+      "options": [
+        "الجزائر",
+        "الهيليوم",
+        "باكستان",
+        "البحرين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1303,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز C؟",
+      "options": [
+        "الكربون",
+        "الزئبق",
+        "النحاس",
+        "الكويت"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1304,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز N؟",
+      "options": [
+        "الأكسجين",
+        "الكالسيوم",
+        "إندونيسيا",
+        "النيتروجين"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1305,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز O؟",
+      "options": [
+        "تايلاند",
+        "الهيليوم",
+        "الجزائر",
+        "الأكسجين"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1306,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Na؟",
+      "options": [
+        "الكربون",
+        "الصوديوم",
+        "البحرين",
+        "الهيليوم"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1307,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Mg؟",
+      "options": [
+        "الكالسيوم",
+        "المغنيسيوم",
+        "الهيليوم",
+        "الهيدروجين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1308,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Al؟",
+      "options": [
+        "السعودية",
+        "إندونيسيا",
+        "البوتاسيوم",
+        "الألومنيوم"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1309,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Si؟",
+      "options": [
+        "السيليكون",
+        "إندونيسيا",
+        "الهيليوم",
+        "البوتاسيوم"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1310,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Cl؟",
+      "options": [
+        "البحرين",
+        "الكلور",
+        "الرصاص",
+        "الفضة"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1311,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز K؟",
+      "options": [
+        "الأكسجين",
+        "إندونيسيا",
+        "الألومنيوم",
+        "البوتاسيوم"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1312,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Ca؟",
+      "options": [
+        "الصوديوم",
+        "موريتانيا",
+        "السيليكون",
+        "الكالسيوم"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1313,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Fe؟",
+      "options": [
+        "المغرب",
+        "الحديد",
+        "الرصاص",
+        "الزئبق"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1314,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Cu؟",
+      "options": [
+        "لبنان",
+        "الكويت",
+        "الأردن",
+        "النحاس"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1315,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Zn؟",
+      "options": [
+        "الزنك",
+        "عُمان",
+        "ليبيا",
+        "تونس"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1316,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Ag؟",
+      "options": [
+        "اليود",
+        "الفضة",
+        "الصين",
+        "سوريا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1317,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Sn؟",
+      "options": [
+        "الإمارات",
+        "القصدير",
+        "السعودية",
+        "فلسطين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1318,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز I؟",
+      "options": [
+        "اليود",
+        "ليبيا",
+        "إيران",
+        "الهند"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1319,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Au؟",
+      "options": [
+        "الصين",
+        "الذهب",
+        "الحديد",
+        "ليبيا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1320,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Hg؟",
+      "options": [
+        "الأردن",
+        "النحاس",
+        "الزئبق",
+        "اليابان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1321,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز Pb؟",
+      "options": [
+        "الرصاص",
+        "الكلور",
+        "الحديد",
+        "العراق"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1322,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي عنصر كيميائي يحمل الرمز U؟",
+      "options": [
+        "الكالسيوم",
+        "السيليكون",
+        "المغنيسيوم",
+        "اليورانيوم"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1323,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الهيدروجين؟",
+      "options": [
+        "19",
+        "6",
+        "2",
+        "1"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1324,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الهيليوم؟",
+      "options": [
+        "19",
+        "26",
+        "2",
+        "79"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1325,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الكربون؟",
+      "options": [
+        "1",
+        "6",
+        "47",
+        "79"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1326,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر النيتروجين؟",
+      "options": [
+        "2",
+        "50",
+        "53",
+        "7"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1327,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الأكسجين؟",
+      "options": [
+        "8",
+        "82",
+        "29",
+        "92"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1328,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الصوديوم؟",
+      "options": [
+        "92",
+        "14",
+        "11",
+        "19"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1329,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر المغنيسيوم؟",
+      "options": [
+        "92",
+        "29",
+        "12",
+        "82"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1330,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الألومنيوم؟",
+      "options": [
+        "13",
+        "50",
+        "20",
+        "30"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1331,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر السيليكون؟",
+      "options": [
+        "17",
+        "13",
+        "26",
+        "14"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1332,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الكلور؟",
+      "options": [
+        "13",
+        "20",
+        "17",
+        "80"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1333,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر البوتاسيوم؟",
+      "options": [
+        "19",
+        "53",
+        "29",
+        "92"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1334,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الكالسيوم؟",
+      "options": [
+        "19",
+        "20",
+        "26",
+        "12"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1335,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الحديد؟",
+      "options": [
+        "92",
+        "20",
+        "12",
+        "26"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1336,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر النحاس؟",
+      "options": [
+        "12",
+        "92",
+        "26",
+        "29"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1337,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الزنك؟",
+      "options": [
+        "30",
+        "92",
+        "50",
+        "82"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1338,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الفضة؟",
+      "options": [
+        "80",
+        "30",
+        "47",
+        "17"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1339,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر القصدير؟",
+      "options": [
+        "79",
+        "92",
+        "50",
+        "29"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1340,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر اليود؟",
+      "options": [
+        "11",
+        "79",
+        "53",
+        "92"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1341,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الذهب؟",
+      "options": [
+        "20",
+        "26",
+        "79",
+        "17"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1342,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الزئبق؟",
+      "options": [
+        "12",
+        "79",
+        "80",
+        "17"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1343,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر الرصاص؟",
+      "options": [
+        "79",
+        "82",
+        "80",
+        "30"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1344,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "ما العدد الذري لعنصر اليورانيوم؟",
+      "options": [
+        "47",
+        "50",
+        "29",
+        "92"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1345,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «المشتري»؟",
+      "options": [
+        "الكوكب المعروف بالكوكب الأحمر",
+        "أكبر كوكب في المجموعة الشمسية",
+        "العالم الذي صاغ قوانين الحركة",
+        "المكتبة القديمة الشهيرة في مصر"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1346,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «عطارد»؟",
+      "options": [
+        "مؤلف مسرحية هاملت",
+        "القمر الطبيعي للأرض",
+        "ذاكرة الوصول العشوائي",
+        "أقرب كوكب إلى الشمس"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1347,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «المريخ»؟",
+      "options": [
+        "الكوكب المعروف بالكوكب الأحمر",
+        "المتصفح الذي تطوره مايكروسوفت",
+        "المكتبة القديمة الشهيرة في مصر",
+        "العالم الذي صاغ قوانين الحركة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1348,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «زحل»؟",
+      "options": [
+        "درجة تجمد الماء مئويًا",
+        "أصغر عظمة في جسم الإنسان",
+        "الكوكب المشهور بحلقاته",
+        "العملة الرسمية في سويسرا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1349,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «القمر»؟",
+      "options": [
+        "أعمق محيطات الأرض",
+        "القمر الطبيعي للأرض",
+        "مؤلف رواية البؤساء",
+        "أقرب كوكب إلى الشمس"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1350,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «درب التبانة»؟",
+      "options": [
+        "الجزء النباتي الذي يمتص الماء من التربة",
+        "المجرة التي تقع فيها المجموعة الشمسية",
+        "الطبيب المسلم صاحب كتاب القانون في الطب",
+        "القائد القرطاجي الذي عبر جبال الألب"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1351,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «نيوتن»؟",
+      "options": [
+        "مصر — القاهرة",
+        "وحدة قياس التردد",
+        "وحدة قياس القوة",
+        "العراق — بغداد"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1352,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «أمبير»؟",
+      "options": [
+        "الحرب التي انتهت عام 1945",
+        "وحدة قياس التيار الكهربائي",
+        "المتصفح الذي تطوره موزيلا",
+        "القائد المسلم في معركة حطين"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1353,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «واط»؟",
+      "options": [
+        "المادة الوراثية داخل الخلايا",
+        "الحيوان الذي يملك ثلاثة قلوب",
+        "جهاز توجيه الشبكة المنزلية",
+        "وحدة قياس القدرة الكهربائية"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1354,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «هرتز»؟",
+      "options": [
+        "السعودية — الرياض",
+        "أعمق محيطات الأرض",
+        "وحدة قياس التردد",
+        "كوريا الجنوبية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1355,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «النيتروجين»؟",
+      "options": [
+        "الرياضة التي تستخدم مضربًا وريشة",
+        "الغاز الأكثر وفرة في الغلاف الجوي",
+        "السفينة الشهيرة التي غرقت عام 1912",
+        "المنفذ الشائع في الهواتف الحديثة"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1356,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الأكسجين»؟",
+      "options": [
+        "لغة ترميز صفحات الويب",
+        "الغاز الضروري للتنفس",
+        "درجة تجمد الماء مئويًا",
+        "مؤلف مسرحية هاملت"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1357,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «القلب»؟",
+      "options": [
+        "أقرب كوكب إلى الشمس",
+        "العضو الذي يضخ الدم",
+        "مؤلف مسرحية هاملت",
+        "الغاز الضروري للتنفس"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1358,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الجلد»؟",
+      "options": [
+        "أكبر عضو في جسم الإنسان",
+        "اللغة الرسمية في النمسا",
+        "عدد ألوان قوس قزح الشائعة",
+        "الحضارة التي بنت البتراء"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1359,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «عظمة الفخذ»؟",
+      "options": [
+        "أداة تتبع إصدارات الكود",
+        "اللغة الرسمية في البرازيل",
+        "أكبر عظمة في جسم الإنسان",
+        "مؤلف رواية الحرب والسلام"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1360,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «عظمة الركاب»؟",
+      "options": [
+        "أصغر عظمة في جسم الإنسان",
+        "الحضارة التي بنت البتراء",
+        "أكبر عضو في جسم الإنسان",
+        "أكبر عظمة في جسم الإنسان"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1361,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «DNA»؟",
+      "options": [
+        "الشركة المطورة لنظام أندرويد",
+        "المادة الوراثية داخل الخلايا",
+        "الشركة المطورة لنظام ويندوز",
+        "المتصفح الذي تطوره مايكروسوفت"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1362,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «البناء الضوئي»؟",
+      "options": [
+        "الطبيب المسلم صاحب كتاب القانون في الطب",
+        "عدد الحلقات في شعار الألعاب الأولمبية",
+        "العملية التي تصنع بها النباتات غذاءها",
+        "المجرة التي تقع فيها المجموعة الشمسية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1363,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «صفر»؟",
+      "options": [
+        "درجة تجمد الماء مئويًا",
+        "الغاز الضروري للتنفس",
+        "الكوكب المشهور بحلقاته",
+        "اللغة الرسمية في النمسا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1364,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «100»؟",
+      "options": [
+        "الإمبراطورية التي اتخذت القسطنطينية عاصمة",
+        "المدينة التي كانت عاصمة الدولة العباسية",
+        "قاعدة البيانات العلائقية تستعمل غالبًا لغة",
+        "درجة غليان الماء مئويًا عند الضغط المعتاد"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1365,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «300000»؟",
+      "options": [
+        "الجزء النباتي الذي يمتص الماء من التربة",
+        "مخترع الطباعة بالحروف المتحركة في أوروبا",
+        "الدولة التي انطلقت منها النهضة الأوروبية",
+        "سرعة الضوء تقريبًا بالكيلومتر في الثانية"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1366,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «8»؟",
+      "options": [
+        "وحدة قياس القدرة الكهربائية",
+        "الحرب التي انتهت عام 1945",
+        "عدد كواكب المجموعة الشمسية",
+        "جهاز توجيه الشبكة المنزلية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1367,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «23»؟",
+      "options": [
+        "العملة الرسمية في المملكة المتحدة",
+        "الغاز الأكثر وفرة في الغلاف الجوي",
+        "عدد أزواج الكروموسومات لدى الإنسان",
+        "الحرب التي استمرت من 1914 إلى 1918"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1368,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «المخيخ»؟",
+      "options": [
+        "الجزء المسؤول عن التوازن في الدماغ",
+        "النظام مفتوح المصدر الشهير للخوادم",
+        "عدد أزواج الكروموسومات لدى الإنسان",
+        "العملة الرسمية في المملكة المتحدة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1369,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الجذر»؟",
+      "options": [
+        "الجزء النباتي الذي يمتص الماء من التربة",
+        "المدينة التي كانت عاصمة الدولة العباسية",
+        "عدد اللاعبين الأساسيين في فريق كرة القدم",
+        "الرسام الهولندي صاحب لوحة ليلة النجوم"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1370,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «طبقة الأوزون»؟",
+      "options": [
+        "مخترع الطباعة بالحروف المتحركة في أوروبا",
+        "الإمبراطورية التي اتخذت القسطنطينية عاصمة",
+        "الطبقة التي تحمي الأرض من الأشعة فوق البنفسجية",
+        "لغة برمجة تشتهر بعلوم البيانات والذكاء الاصطناعي"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1371,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «المحيط الهادئ»؟",
+      "options": [
+        "مؤلف مسرحية هاملت",
+        "السعودية — الرياض",
+        "معالج الرسوميات",
+        "أعمق محيطات الأرض"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1372,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الحوت الأزرق»؟",
+      "options": [
+        "وحدة قياس القوة",
+        "العراق — بغداد",
+        "الأردن — عمّان",
+        "أكبر حيوان معروف"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1373,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الفهد»؟",
+      "options": [
+        "الأردن — عمّان",
+        "كوريا الجنوبية",
+        "أسرع حيوان بري",
+        "وحدة قياس التردد"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1374,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الأخطبوط»؟",
+      "options": [
+        "الحيوان الذي يملك ثلاثة قلوب",
+        "المتصفح الذي تطوره مايكروسوفت",
+        "الكوكب المعروف بالكوكب الأحمر",
+        "أول إنسان مشى على سطح القمر"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1375,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الأنباط»؟",
+      "options": [
+        "عدد أشهر السنة الميلادية",
+        "أكبر عظمة في جسم الإنسان",
+        "الحضارة التي بنت البتراء",
+        "عدد ألوان قوس قزح الشائعة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1376,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «المصريون القدماء»؟",
+      "options": [
+        "المكتبة القديمة الشهيرة في مصر",
+        "العالم الذي اشتهر بدراسة البصريات",
+        "الحضارة التي بنت أهرامات الجيزة",
+        "العملة الرسمية في المملكة المتحدة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1377,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «يوهان غوتنبرغ»؟",
+      "options": [
+        "مخترع الطباعة بالحروف المتحركة في أوروبا",
+        "الدولة التي انطلقت منها النهضة الأوروبية",
+        "الموقع الأثري الشهير ماتشو بيتشو بناه شعب",
+        "سرعة الضوء تقريبًا بالكيلومتر في الثانية"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1378,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «توماس إديسون»؟",
+      "options": [
+        "المجرة التي تقع فيها المجموعة الشمسية",
+        "مخترع المصباح الكهربائي العملي الشهير",
+        "الطبيب المسلم صاحب كتاب القانون في الطب",
+        "الحضارة التي استخدمت الكتابة المسمارية"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1379,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «إسحاق نيوتن»؟",
+      "options": [
+        "الحضارة التي اشتهرت بحدائق بابل",
+        "العالم الذي صاغ قوانين الحركة",
+        "المادة الوراثية داخل الخلايا",
+        "وحدة قياس القدرة الكهربائية"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1380,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «ألبرت أينشتاين»؟",
+      "options": [
+        "العالم الذي صاغ قوانين الحركة",
+        "المتصفح الذي تطوره مايكروسوفت",
+        "الشركة المطورة لنظام أندرويد",
+        "العالم المرتبط بنظرية النسبية"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1381,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «ابن بطوطة»؟",
+      "options": [
+        "الرسام الهولندي صاحب لوحة ليلة النجوم",
+        "الجزء النباتي الذي يمتص الماء من التربة",
+        "الرحالة المغربي صاحب كتاب تحفة النظار",
+        "المدينة التي كانت عاصمة الدولة العباسية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1382,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الخوارزمي»؟",
+      "options": [
+        "معالج الرسوميات",
+        "كوريا الجنوبية",
+        "عدد أيام الأسبوع",
+        "مؤسس علم الجبر"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1383,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «ابن سينا»؟",
+      "options": [
+        "الطبيب المسلم صاحب كتاب القانون في الطب",
+        "الدولة التي انطلقت منها النهضة الأوروبية",
+        "الحضارة التي استخدمت الكتابة المسمارية",
+        "مخترع الطباعة بالحروف المتحركة في أوروبا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1384,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «ابن الهيثم»؟",
+      "options": [
+        "الغاز الأكثر وفرة في الغلاف الجوي",
+        "العملة الرسمية في المملكة المتحدة",
+        "العالم الذي اشتهر بدراسة البصريات",
+        "السفينة الشهيرة التي غرقت عام 1912"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1385,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «بومبي»؟",
+      "options": [
+        "المدينة الرومانية التي دفنها بركان فيزوف",
+        "عدد اللاعبين الأساسيين في فريق كرة القدم",
+        "الجزء النباتي الذي يمتص الماء من التربة",
+        "الموقع الأثري الشهير ماتشو بيتشو بناه شعب"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1386,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «بغداد»؟",
+      "options": [
+        "سرعة الضوء تقريبًا بالكيلومتر في الثانية",
+        "المدينة التي كانت عاصمة الدولة العباسية",
+        "درجة غليان الماء مئويًا عند الضغط المعتاد",
+        "المجرة التي تقع فيها المجموعة الشمسية"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1387,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «صلاح الدين الأيوبي»؟",
+      "options": [
+        "أقصر سورة في القرآن الكريم",
+        "الشركة المطورة لنظام ويندوز",
+        "وحدة قياس التيار الكهربائي",
+        "القائد المسلم في معركة حطين"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1388,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «هانيبال»؟",
+      "options": [
+        "الحرب التي استمرت من 1914 إلى 1918",
+        "الرحالة المغربي صاحب كتاب تحفة النظار",
+        "القائد القرطاجي الذي عبر جبال الألب",
+        "العملة الرسمية في المملكة المتحدة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1389,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «البيزنطية»؟",
+      "options": [
+        "الطبيب المسلم صاحب كتاب القانون في الطب",
+        "الإمبراطورية التي اتخذت القسطنطينية عاصمة",
+        "الدولة التي انطلقت منها النهضة الأوروبية",
+        "المدينة الرومانية التي دفنها بركان فيزوف"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1390,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «السومرية»؟",
+      "options": [
+        "الحضارة التي استخدمت الكتابة المسمارية",
+        "سرعة الضوء تقريبًا بالكيلومتر في الثانية",
+        "المجرة التي تقع فيها المجموعة الشمسية",
+        "الطبيب المسلم صاحب كتاب القانون في الطب"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1391,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «البابلية»؟",
+      "options": [
+        "الغاز الأكثر وفرة في الغلاف الجوي",
+        "المتصفح الذي تطوره مايكروسوفت",
+        "الحضارة التي اشتهرت بحدائق بابل",
+        "العملة الرسمية في المملكة المتحدة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1392,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «مكتبة الإسكندرية»؟",
+      "options": [
+        "المكتبة القديمة الشهيرة في مصر",
+        "الكوكب المعروف بالكوكب الأحمر",
+        "المتصفح الذي تطوره مايكروسوفت",
+        "العالم الذي صاغ قوانين الحركة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1393,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «نيل أرمسترونغ»؟",
+      "options": [
+        "أول إنسان مشى على سطح القمر",
+        "الشركة المطورة لنظام أندرويد",
+        "الشركة المطورة لنظام ويندوز",
+        "أقصر سورة في القرآن الكريم"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1394,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «تايتانيك»؟",
+      "options": [
+        "عدد أزواج الكروموسومات لدى الإنسان",
+        "العالم الذي اشتهر بدراسة البصريات",
+        "السفينة الشهيرة التي غرقت عام 1912",
+        "البروتوكول الشائع لتصفح الويب الآمن"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1395,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «إيطاليا»؟",
+      "options": [
+        "المدينة الرومانية التي دفنها بركان فيزوف",
+        "درجة غليان الماء مئويًا عند الضغط المعتاد",
+        "قاعدة البيانات العلائقية تستعمل غالبًا لغة",
+        "الدولة التي انطلقت منها النهضة الأوروبية"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1396,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الحرب العالمية الأولى»؟",
+      "options": [
+        "عدد أزواج الكروموسومات لدى الإنسان",
+        "الغاز الأكثر وفرة في الغلاف الجوي",
+        "العملة الرسمية في المملكة المتحدة",
+        "الحرب التي استمرت من 1914 إلى 1918"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1397,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الحرب العالمية الثانية»؟",
+      "options": [
+        "عدد كواكب المجموعة الشمسية",
+        "الشبكة العالمية للمعلومات",
+        "اللغة الرسمية في البرازيل",
+        "الحرب التي انتهت عام 1945"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1398,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «روما»؟",
+      "options": [
+        "مؤلف رواية مئة عام من العزلة",
+        "وحدة قياس القدرة الكهربائية",
+        "المدينة التي تضم الكولوسيوم",
+        "عدد كواكب المجموعة الشمسية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1399,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الإنكا»؟",
+      "options": [
+        "الإمبراطورية التي اتخذت القسطنطينية عاصمة",
+        "قاعدة البيانات العلائقية تستعمل غالبًا لغة",
+        "الموقع الأثري الشهير ماتشو بيتشو بناه شعب",
+        "سرعة الضوء تقريبًا بالكيلومتر في الثانية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1400,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «فيكتور هوغو»؟",
+      "options": [
+        "أكبر حيوان معروف",
+        "وحدة قياس التردد",
+        "عدد أيام الأسبوع",
+        "مؤلف رواية البؤساء"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1401,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «ويليام شكسبير»؟",
+      "options": [
+        "معالج الرسوميات",
+        "مؤلف مسرحية هاملت",
+        "عدد أيام الأسبوع",
+        "القمر الطبيعي للأرض"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1402,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «ميغيل دي ثيربانتس»؟",
+      "options": [
+        "الغاز الضروري للتنفس",
+        "أقرب كوكب إلى الشمس",
+        "القمر الطبيعي للأرض",
+        "مؤلف رواية دون كيشوت"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1403,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «ليو تولستوي»؟",
+      "options": [
+        "العملة الرسمية في اليابان",
+        "الحرب التي انتهت عام 1945",
+        "مؤلف رواية الحرب والسلام",
+        "اللغة الرسمية في البرازيل"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1404,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «غابرييل غارسيا ماركيز»؟",
+      "options": [
+        "مؤلف رواية مئة عام من العزلة",
+        "أول إنسان مشى على سطح القمر",
+        "الشاعر الملقب بأمير الشعراء",
+        "وحدة قياس القدرة الكهربائية"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1405,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «أحمد شوقي»؟",
+      "options": [
+        "القائد المسلم في معركة حطين",
+        "الشاعر الملقب بأمير الشعراء",
+        "أطول سورة في القرآن الكريم",
+        "الرسام الذي رسم الموناليزا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1406,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «ابن خلدون»؟",
+      "options": [
+        "مؤلف مقدمة ابن خلدون",
+        "الغاز الضروري للتنفس",
+        "العضو الذي يضخ الدم",
+        "مؤلف رواية البؤساء"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1407,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «ليوناردو دا فينشي»؟",
+      "options": [
+        "وحدة قياس القدرة الكهربائية",
+        "عدد كواكب المجموعة الشمسية",
+        "الرسام الذي رسم الموناليزا",
+        "أقصر سورة في القرآن الكريم"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1408,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «فنسنت فان غوخ»؟",
+      "options": [
+        "الطبيب المسلم صاحب كتاب القانون في الطب",
+        "المدينة التي كانت عاصمة الدولة العباسية",
+        "الدولة التي انطلقت منها النهضة الأوروبية",
+        "الرسام الهولندي صاحب لوحة ليلة النجوم"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1409,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «لودفيغ فان بيتهوفن»؟",
+      "options": [
+        "الموسيقي الذي ألّف السيمفونية التاسعة الشهيرة",
+        "قاعدة البيانات العلائقية تستعمل غالبًا لغة",
+        "سرعة الضوء تقريبًا بالكيلومتر في الثانية",
+        "الموقع الأثري الشهير ماتشو بيتشو بناه شعب"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1410,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «البرتغالية»؟",
+      "options": [
+        "أصغر عظمة في جسم الإنسان",
+        "المتصفح الذي تطوره موزيلا",
+        "الحرب التي انتهت عام 1945",
+        "اللغة الرسمية في البرازيل"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1411,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الألمانية»؟",
+      "options": [
+        "الحضارة التي بنت البتراء",
+        "أداة تتبع إصدارات الكود",
+        "اللغة الرسمية في النمسا",
+        "أكبر عضو في جسم الإنسان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1412,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الين»؟",
+      "options": [
+        "الحضارة التي بنت البتراء",
+        "أصغر عظمة في جسم الإنسان",
+        "اللغة الرسمية في البرازيل",
+        "العملة الرسمية في اليابان"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1413,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الجنيه الإسترليني»؟",
+      "options": [
+        "الامتداد الشائع للمستندات المحمولة",
+        "العملة الرسمية في المملكة المتحدة",
+        "العالم الذي اشتهر بدراسة البصريات",
+        "النظام مفتوح المصدر الشهير للخوادم"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1414,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الفرنك السويسري»؟",
+      "options": [
+        "عدد ألوان قوس قزح الشائعة",
+        "اللغة الرسمية في النمسا",
+        "العملة الرسمية في سويسرا",
+        "أكبر عضو في جسم الإنسان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1415,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «سورة البقرة»؟",
+      "options": [
+        "أقصر سورة في القرآن الكريم",
+        "أول إنسان مشى على سطح القمر",
+        "أطول سورة في القرآن الكريم",
+        "وحدة قياس التيار الكهربائي"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1416,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «سورة الكوثر»؟",
+      "options": [
+        "وحدة قياس القدرة الكهربائية",
+        "جهاز توجيه الشبكة المنزلية",
+        "الشركة المنتجة لهواتف آيفون",
+        "أقصر سورة في القرآن الكريم"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1417,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «7»؟",
+      "options": [
+        "كوريا الجنوبية",
+        "عدد أيام الأسبوع",
+        "معالج الرسوميات",
+        "أكبر حيوان معروف"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1418,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «12»؟",
+      "options": [
+        "العملة الرسمية في سويسرا",
+        "الشبكة العالمية للمعلومات",
+        "عدد أشهر السنة الميلادية",
+        "اللغة الرسمية في النمسا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1419,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «7»؟",
+      "options": [
+        "عدد ألوان قوس قزح الشائعة",
+        "العملة الرسمية في اليابان",
+        "الشبكة العالمية للمعلومات",
+        "المتصفح الذي تطوره موزيلا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1420,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الريشة الطائرة»؟",
+      "options": [
+        "الحرب التي استمرت من 1914 إلى 1918",
+        "المكتبة القديمة الشهيرة في مصر",
+        "الرياضة التي تستخدم مضربًا وريشة",
+        "العملة الرسمية في المملكة المتحدة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1421,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «5»؟",
+      "options": [
+        "الجزء النباتي الذي يمتص الماء من التربة",
+        "درجة غليان الماء مئويًا عند الضغط المعتاد",
+        "الحضارة التي استخدمت الكتابة المسمارية",
+        "عدد اللاعبين الأساسيين في فريق كرة السلة"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1422,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «11»؟",
+      "options": [
+        "عدد اللاعبين الأساسيين في فريق كرة القدم",
+        "الإمبراطورية التي اتخذت القسطنطينية عاصمة",
+        "الحضارة التي استخدمت الكتابة المسمارية",
+        "درجة غليان الماء مئويًا عند الضغط المعتاد"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1423,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «5»؟",
+      "options": [
+        "المجرة التي تقع فيها المجموعة الشمسية",
+        "الرحالة المغربي صاحب كتاب تحفة النظار",
+        "عدد الحلقات في شعار الألعاب الأولمبية",
+        "البروتوكول الشائع لتصفح الويب الآمن"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1424,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «اليونان»؟",
+      "options": [
+        "الدولة التي نشأت فيها الألعاب الأولمبية القديمة",
+        "الطبقة التي تحمي الأرض من الأشعة فوق البنفسجية",
+        "مخترع الطباعة بالحروف المتحركة في أوروبا",
+        "لغة برمجة تشتهر بعلوم البيانات والذكاء الاصطناعي"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1425,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «جوجل»؟",
+      "options": [
+        "المدينة التي تضم الكولوسيوم",
+        "المادة الوراثية داخل الخلايا",
+        "القائد المسلم في معركة حطين",
+        "الشركة المطورة لنظام أندرويد"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1426,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «مايكروسوفت»؟",
+      "options": [
+        "أطول سورة في القرآن الكريم",
+        "الشركة المطورة لنظام ويندوز",
+        "الشاعر الملقب بأمير الشعراء",
+        "الشركة المنتجة لهواتف آيفون"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1427,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «آبل»؟",
+      "options": [
+        "أقصر سورة في القرآن الكريم",
+        "الشركة المنتجة لهواتف آيفون",
+        "الشاعر الملقب بأمير الشعراء",
+        "أول إنسان مشى على سطح القمر"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1428,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «HTML»؟",
+      "options": [
+        "لغة ترميز صفحات الويب",
+        "الغاز الضروري للتنفس",
+        "مؤلف مقدمة ابن خلدون",
+        "أداة تتبع إصدارات الكود"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1429,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «CSS»؟",
+      "options": [
+        "القائد القرطاجي الذي عبر جبال الألب",
+        "الرياضة التي تستخدم مضربًا وريشة",
+        "عدد أزواج الكروموسومات لدى الإنسان",
+        "اللغة المستخدمة لتنسيق صفحات الويب"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1430,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «Git»؟",
+      "options": [
+        "أكبر عضو في جسم الإنسان",
+        "أكبر عظمة في جسم الإنسان",
+        "أداة تتبع إصدارات الكود",
+        "وحدة المعالجة المركزية"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1431,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «CPU»؟",
+      "options": [
+        "وحدة المعالجة المركزية",
+        "أداة تتبع إصدارات الكود",
+        "اللغة الرسمية في النمسا",
+        "العملة الرسمية في سويسرا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1432,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «RAM»؟",
+      "options": [
+        "ذاكرة الوصول العشوائي",
+        "الغاز الضروري للتنفس",
+        "القمر الطبيعي للأرض",
+        "مؤلف رواية دون كيشوت"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1433,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «GPU»؟",
+      "options": [
+        "معالج الرسوميات",
+        "كوريا الجنوبية",
+        "عدد أيام الأسبوع",
+        "لبنان — بيروت"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1434,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «HTTPS»؟",
+      "options": [
+        "البروتوكول الشائع لتصفح الويب الآمن",
+        "اللغة المستخدمة لتنسيق صفحات الويب",
+        "القائد القرطاجي الذي عبر جبال الألب",
+        "عدد أزواج الكروموسومات لدى الإنسان"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1435,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «PDF»؟",
+      "options": [
+        "السفينة الشهيرة التي غرقت عام 1912",
+        "الجزء المسؤول عن التوازن في الدماغ",
+        "الامتداد الشائع للمستندات المحمولة",
+        "النظام مفتوح المصدر الشهير للخوادم"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1436,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الموجّه»؟",
+      "options": [
+        "جهاز توجيه الشبكة المنزلية",
+        "الرسام الذي رسم الموناليزا",
+        "الشبكة العالمية للمعلومات",
+        "وحدة قياس التيار الكهربائي"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1437,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «Python»؟",
+      "options": [
+        "قاعدة البيانات العلائقية تستعمل غالبًا لغة",
+        "لغة برمجة تشتهر بعلوم البيانات والذكاء الاصطناعي",
+        "الموقع الأثري الشهير ماتشو بيتشو بناه شعب",
+        "درجة غليان الماء مئويًا عند الضغط المعتاد"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1438,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «SQL»؟",
+      "options": [
+        "الموسيقي الذي ألّف السيمفونية التاسعة الشهيرة",
+        "درجة غليان الماء مئويًا عند الضغط المعتاد",
+        "قاعدة البيانات العلائقية تستعمل غالبًا لغة",
+        "الجزء النباتي الذي يمتص الماء من التربة"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1439,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «الإنترنت»؟",
+      "options": [
+        "الشبكة العالمية للمعلومات",
+        "الحرب التي انتهت عام 1945",
+        "العملة الرسمية في اليابان",
+        "الحضارة التي بنت البتراء"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1440,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «DNS»؟",
+      "options": [
+        "عدد اللاعبين الأساسيين في فريق كرة القدم",
+        "الخدمة التي تربط أسماء النطاقات بعناوين IP",
+        "الجزء النباتي الذي يمتص الماء من التربة",
+        "سرعة الضوء تقريبًا بالكيلومتر في الثانية"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1441,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «Firefox»؟",
+      "options": [
+        "عدد أشهر السنة الميلادية",
+        "الرسام الذي رسم الموناليزا",
+        "المتصفح الذي تطوره موزيلا",
+        "أكبر عظمة في جسم الإنسان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1442,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «Edge»؟",
+      "options": [
+        "الحضارة التي بنت أهرامات الجيزة",
+        "المتصفح الذي تطوره مايكروسوفت",
+        "العالم الذي صاغ قوانين الحركة",
+        "الشاعر الملقب بأمير الشعراء"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1443,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «USB-C»؟",
+      "options": [
+        "المنفذ الشائع في الهواتف الحديثة",
+        "اللغة المستخدمة لتنسيق صفحات الويب",
+        "السفينة الشهيرة التي غرقت عام 1912",
+        "العملة الرسمية في المملكة المتحدة"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1444,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي وصف ينطبق على «Linux»؟",
+      "options": [
+        "اللغة المستخدمة لتنسيق صفحات الويب",
+        "الجزء المسؤول عن التوازن في الدماغ",
+        "النظام مفتوح المصدر الشهير للخوادم",
+        "السفينة الشهيرة التي غرقت عام 1912"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1445,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي زوج من الدولة والعاصمة صحيح؟",
+      "options": [
+        "العراق — بغداد",
+        "معالج الرسوميات",
+        "وحدة قياس التردد",
+        "الأردن — عمّان"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1446,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي زوج من الدولة والعاصمة صحيح؟",
+      "options": [
+        "كوريا الجنوبية",
+        "وحدة قياس القوة",
+        "مصر — القاهرة",
+        "مؤسس علم الجبر"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1447,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي زوج من الدولة والعاصمة صحيح؟",
+      "options": [
+        "أعمق محيطات الأرض",
+        "مؤلف رواية البؤساء",
+        "مؤلف مسرحية هاملت",
+        "السعودية — الرياض"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1448,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي زوج من الدولة والعاصمة صحيح؟",
+      "options": [
+        "العراق — بغداد",
+        "وحدة قياس التردد",
+        "كوريا الجنوبية",
+        "الأردن — عمّان"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1449,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي زوج من الدولة والعاصمة صحيح؟",
+      "options": [
+        "سوريا — دمشق",
+        "أسرع حيوان بري",
+        "مصر — القاهرة",
+        "الهيدروجين"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1450,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "normal",
+      "text": "أي زوج من الدولة والعاصمة صحيح؟",
+      "options": [
+        "مؤسس علم الجبر",
+        "وحدة قياس القوة",
+        "لبنان — بيروت",
+        "وحدة قياس التردد"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1504,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "عمّان هي عاصمة الأردن.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1505,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "القاهرة هي عاصمة مصر.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1506,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الرياض هي عاصمة السعودية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1507,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "بغداد هي عاصمة العراق.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1508,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "دمشق هي عاصمة سوريا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1509,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "بيروت هي عاصمة لبنان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1510,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "القدس هي عاصمة فلسطين.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1511,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "أبوظبي هي عاصمة الإمارات.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1512,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الدوحة هي عاصمة قطر.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1513,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "مدينة الكويت هي عاصمة الكويت.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1514,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "مسقط هي عاصمة عُمان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1515,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "المنامة هي عاصمة البحرين.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1516,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الرباط هي عاصمة المغرب.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1517,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الجزائر هي عاصمة الجزائر.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1518,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "تونس هي عاصمة تونس.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1519,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "طرابلس هي عاصمة ليبيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1520,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الخرطوم هي عاصمة السودان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1521,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "نواكشوط هي عاصمة موريتانيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1522,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "أنقرة هي عاصمة تركيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1523,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "طهران هي عاصمة إيران.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1524,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "طوكيو هي عاصمة اليابان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1525,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "بكين هي عاصمة الصين.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1526,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "نيودلهي هي عاصمة الهند.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1527,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "إسلام آباد هي عاصمة باكستان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1528,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "جاكرتا هي عاصمة إندونيسيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1529,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "كوالالمبور هي عاصمة ماليزيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1530,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "بانكوك هي عاصمة تايلاند.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1531,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "سيول هي عاصمة كوريا الجنوبية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1532,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "موسكو هي عاصمة روسيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1533,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "باريس هي عاصمة فرنسا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1534,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "المشتري هو/هي أكبر كوكب في المجموعة الشمسية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1535,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "عطارد هو/هي أقرب كوكب إلى الشمس.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1536,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "المريخ هو/هي الكوكب المعروف بالكوكب الأحمر.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1537,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "زحل هو/هي الكوكب المشهور بحلقاته.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1538,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "القمر هو/هي القمر الطبيعي للأرض.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1539,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "درب التبانة هو/هي المجرة التي تقع فيها المجموعة الشمسية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1540,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "نيوتن هو/هي وحدة قياس القوة.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1541,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "أمبير هو/هي وحدة قياس التيار الكهربائي.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1542,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "واط هو/هي وحدة قياس القدرة الكهربائية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1543,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "هرتز هو/هي وحدة قياس التردد.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1544,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "النيتروجين هو/هي الغاز الأكثر وفرة في الغلاف الجوي.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1545,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الأكسجين هو/هي الغاز الضروري للتنفس.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1546,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "القلب هو/هي العضو الذي يضخ الدم.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1547,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الجلد هو/هي أكبر عضو في جسم الإنسان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1548,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "عظمة الفخذ هو/هي أكبر عظمة في جسم الإنسان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1549,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "عظمة الركاب هو/هي أصغر عظمة في جسم الإنسان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1550,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "DNA هو/هي المادة الوراثية داخل الخلايا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1551,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "البناء الضوئي هو/هي العملية التي تصنع بها النباتات غذاءها.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1552,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "صفر هو/هي درجة تجمد الماء مئويًا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1553,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "100 هو/هي درجة غليان الماء مئويًا عند الضغط المعتاد.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1554,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "أبوظبي هي عاصمة الأردن.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1555,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الدوحة هي عاصمة مصر.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1556,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "مدينة الكويت هي عاصمة السعودية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1557,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "مسقط هي عاصمة العراق.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1558,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "المنامة هي عاصمة سوريا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1559,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الرباط هي عاصمة لبنان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1560,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الجزائر هي عاصمة فلسطين.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1561,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "تونس هي عاصمة الإمارات.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1562,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "طرابلس هي عاصمة قطر.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1563,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الخرطوم هي عاصمة الكويت.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1564,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "نواكشوط هي عاصمة عُمان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1565,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "أنقرة هي عاصمة البحرين.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1566,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "طهران هي عاصمة المغرب.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1567,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "طوكيو هي عاصمة الجزائر.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1568,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "بكين هي عاصمة تونس.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1569,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "نيودلهي هي عاصمة ليبيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1570,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "إسلام آباد هي عاصمة السودان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1571,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "جاكرتا هي عاصمة موريتانيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1572,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "كوالالمبور هي عاصمة تركيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1573,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "بانكوك هي عاصمة إيران.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1574,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "سيول هي عاصمة اليابان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1575,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "موسكو هي عاصمة الصين.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1576,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "باريس هي عاصمة الهند.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1577,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "روما هي عاصمة باكستان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1578,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "مدريد هي عاصمة إندونيسيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1579,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "لشبونة هي عاصمة ماليزيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1580,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "برلين هي عاصمة تايلاند.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1581,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "أثينا هي عاصمة كوريا الجنوبية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1582,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "فيينا هي عاصمة روسيا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1583,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "برن هي عاصمة فرنسا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1584,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الأكسجين هو/هي أكبر كوكب في المجموعة الشمسية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1585,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "القلب هو/هي أقرب كوكب إلى الشمس.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1586,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الجلد هو/هي الكوكب المعروف بالكوكب الأحمر.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1587,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "عظمة الفخذ هو/هي الكوكب المشهور بحلقاته.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1588,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "عظمة الركاب هو/هي القمر الطبيعي للأرض.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1589,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "DNA هو/هي المجرة التي تقع فيها المجموعة الشمسية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1590,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "البناء الضوئي هو/هي وحدة قياس القوة.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1591,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "صفر هو/هي وحدة قياس التيار الكهربائي.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1592,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "100 هو/هي وحدة قياس القدرة الكهربائية.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1593,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "300000 هو/هي وحدة قياس التردد.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1594,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "8 هو/هي الغاز الأكثر وفرة في الغلاف الجوي.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1595,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "23 هو/هي الغاز الضروري للتنفس.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1596,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "المخيخ هو/هي العضو الذي يضخ الدم.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1597,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الجذر هو/هي أكبر عضو في جسم الإنسان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1598,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "طبقة الأوزون هو/هي أكبر عظمة في جسم الإنسان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1599,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "المحيط الهادئ هو/هي أصغر عظمة في جسم الإنسان.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1600,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الحوت الأزرق هو/هي المادة الوراثية داخل الخلايا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1601,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الفهد هو/هي العملية التي تصنع بها النباتات غذاءها.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1602,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الأخطبوط هو/هي درجة تجمد الماء مئويًا.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1603,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "truefalse",
+      "text": "الأنباط هو/هي درجة غليان الماء مئويًا عند الضغط المعتاد.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1604,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 1؟",
+      "options": [
+        "الهيليوم",
+        "الألومنيوم",
+        "الهيدروجين",
+        "موريتانيا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1605,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 2؟",
+      "options": [
+        "الهيليوم",
+        "إندونيسيا",
+        "ماليزيا",
+        "تايلاند"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1606,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 6؟",
+      "options": [
+        "السودان",
+        "الكربون",
+        "الجزائر",
+        "العراق"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1607,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 7؟",
+      "options": [
+        "الهيليوم",
+        "النيتروجين",
+        "السيليكون",
+        "المغنيسيوم"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1608,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 8؟",
+      "options": [
+        "السعودية",
+        "الأكسجين",
+        "القصدير",
+        "تايلاند"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1609,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 11؟",
+      "options": [
+        "السودان",
+        "الصوديوم",
+        "موريتانيا",
+        "ماليزيا"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1610,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 12؟",
+      "options": [
+        "السيليكون",
+        "الهيدروجين",
+        "إندونيسيا",
+        "المغنيسيوم"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1611,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 13؟",
+      "options": [
+        "الأكسجين",
+        "البوتاسيوم",
+        "الكالسيوم",
+        "الألومنيوم"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1612,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 14؟",
+      "options": [
+        "موريتانيا",
+        "الكالسيوم",
+        "السيليكون",
+        "النيتروجين"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1613,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 17؟",
+      "options": [
+        "الرصاص",
+        "النحاس",
+        "الكلور",
+        "باكستان"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1614,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 19؟",
+      "options": [
+        "موريتانيا",
+        "النيتروجين",
+        "البوتاسيوم",
+        "الهيدروجين"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1615,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 20؟",
+      "options": [
+        "موريتانيا",
+        "الأكسجين",
+        "الكالسيوم",
+        "الألومنيوم"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1616,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 26؟",
+      "options": [
+        "سوريا",
+        "الرصاص",
+        "الحديد",
+        "الكويت"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1617,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 29؟",
+      "options": [
+        "المغرب",
+        "النحاس",
+        "اليود",
+        "العراق"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1618,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 30؟",
+      "options": [
+        "ليبيا",
+        "الزنك",
+        "تركيا",
+        "اليود"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1619,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 47؟",
+      "options": [
+        "لبنان",
+        "الفضة",
+        "الصين",
+        "الرصاص"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1620,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 50؟",
+      "options": [
+        "ماليزيا",
+        "البحرين",
+        "الجزائر",
+        "القصدير"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1621,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 53؟",
+      "options": [
+        "الهند",
+        "اليود",
+        "الرصاص",
+        "لبنان"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1622,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 79؟",
+      "options": [
+        "الذهب",
+        "إيران",
+        "عُمان",
+        "الهند"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1623,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 80؟",
+      "options": [
+        "الكلور",
+        "الزئبق",
+        "العراق",
+        "تايلاند"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1624,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 82؟",
+      "options": [
+        "الكلور",
+        "المغرب",
+        "الرصاص",
+        "النحاس"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1625,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "أي عنصر عدده الذري 92؟",
+      "options": [
+        "اليورانيوم",
+        "الكالسيوم",
+        "موريتانيا",
+        "الهيدروجين"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1626,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها عمّان؟",
+      "options": [
+        "الحديد",
+        "المغرب",
+        "الأردن",
+        "فلسطين"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1627,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها القاهرة؟",
+      "options": [
+        "20",
+        "مصر",
+        "50",
+        "قطر"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1628,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها الرياض؟",
+      "options": [
+        "الجزائر",
+        "ماليزيا",
+        "السعودية",
+        "الكالسيوم"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1629,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها بغداد؟",
+      "options": [
+        "العراق",
+        "الكويت",
+        "لبنان",
+        "الزئبق"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1630,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها دمشق؟",
+      "options": [
+        "سوريا",
+        "اليود",
+        "الصين",
+        "الذهب"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1631,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها بيروت؟",
+      "options": [
+        "الزنك",
+        "عُمان",
+        "لبنان",
+        "الصين"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1632,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها القدس؟",
+      "options": [
+        "اليابان",
+        "فلسطين",
+        "العراق",
+        "الكويت"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1633,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها أبوظبي؟",
+      "options": [
+        "باكستان",
+        "الصوديوم",
+        "الإمارات",
+        "السيليكون"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1634,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها الدوحة؟",
+      "options": [
+        "مصر",
+        "قطر",
+        "80",
+        "29"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1635,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها مدينة الكويت؟",
+      "options": [
+        "الكويت",
+        "الأردن",
+        "النحاس",
+        "الزئبق"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1636,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها مسقط؟",
+      "options": [
+        "لبنان",
+        "فلسطين",
+        "عُمان",
+        "الصين"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1637,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها المنامة؟",
+      "options": [
+        "البحرين",
+        "الكربون",
+        "السودان",
+        "الجزائر"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1638,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها الرباط؟",
+      "options": [
+        "البحرين",
+        "فلسطين",
+        "المغرب",
+        "العراق"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1639,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها الجزائر؟",
+      "options": [
+        "الجزائر",
+        "تايلاند",
+        "اليابان",
+        "البحرين"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1640,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها تونس؟",
+      "options": [
+        "مصر",
+        "ليبيا",
+        "الهند",
+        "تونس"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1641,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها طرابلس؟",
+      "options": [
+        "سوريا",
+        "ليبيا",
+        "الزنك",
+        "الذهب"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1642,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها الخرطوم؟",
+      "options": [
+        "الجزائر",
+        "السعودية",
+        "السودان",
+        "الحديد"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1643,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها نواكشوط؟",
+      "options": [
+        "المغنيسيوم",
+        "الأكسجين",
+        "السعودية",
+        "موريتانيا"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1644,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها أنقرة؟",
+      "options": [
+        "تركيا",
+        "تونس",
+        "سوريا",
+        "ليبيا"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1645,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها طهران؟",
+      "options": [
+        "الذهب",
+        "عُمان",
+        "الفضة",
+        "إيران"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1646,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها طوكيو؟",
+      "options": [
+        "اليابان",
+        "النحاس",
+        "باكستان",
+        "السعودية"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1647,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها بكين؟",
+      "options": [
+        "تركيا",
+        "الصين",
+        "الكويت",
+        "الفضة"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1648,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها نيودلهي؟",
+      "options": [
+        "سوريا",
+        "الفضة",
+        "الهند",
+        "تركيا"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 1649,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها إسلام آباد؟",
+      "options": [
+        "الأكسجين",
+        "باكستان",
+        "ماليزيا",
+        "الكربون"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1650,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها جاكرتا؟",
+      "options": [
+        "الإمارات",
+        "إندونيسيا",
+        "اليورانيوم",
+        "البوتاسيوم"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 1651,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها كوالالمبور؟",
+      "options": [
+        "ماليزيا",
+        "باكستان",
+        "تايلاند",
+        "الكربون"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 1652,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها بانكوك؟",
+      "options": [
+        "السودان",
+        "النحاس",
+        "باكستان",
+        "تايلاند"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 1653,
+      "category": "general",
+      "difficulty": "hard",
+      "kind": "boom",
+      "text": "ما الدولة التي عاصمتها سيول؟",
+      "options": [
+        "كوريا الجنوبية",
+        "مؤسس علم الجبر",
+        "العراق — بغداد",
+        "أسرع حيوان بري"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "deletedQuestionIds": []
+}
